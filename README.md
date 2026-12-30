@@ -1,3 +1,23 @@
+# TFR-Simulation
+
+## Overview
+
+Exploratory ODE model of CML treatment-free remission scenarios.
+
+## Repository Structure
+
+`main.py`, `src/`, `data/`, `requirements.txt`.
+
+## Getting Started
+
+Inspect the source material and existing instructions. Execution and dependencies have not been independently verified.
+
+## Project Status and Limitations
+
+Toy model, not clinically validated; not for individual treatment decisions.
+
+## Original Documentation and Attribution
+
 ```markdown
 # CML Treatment-Free Remission (TFR) Simulator (Python)
 
@@ -254,3 +274,4 @@ If you use this for your own monitoring data:
 ```
 ::contentReference[oaicite:0]{index=0}
 ```
+
